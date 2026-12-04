@@ -1,0 +1,24 @@
+schema_version: "1.0"
+
+bundle:
+  id: "tg-feature-dev-kit"
+  name: "Feature Dev Kit"
+  version: "0.1.0"
+  role: "feature-development"
+  description: "Feature delivery workflow with AGENTS.md-based governance for Spec Kit projects."
+  author: "Timor Gruber"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=1.4.7"
+
+provides:
+  presets:
+    - id: "tg-feature-delivery"
+      version: "0.6.0"
+      priority: 10
+      strategy: "replace"
+    - id: "tg-agents-md-constitution"
+      version: "0.1.0"
+      priority: 10
+      strategy: "replace"

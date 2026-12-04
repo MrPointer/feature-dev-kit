@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "tg-agents-md-constitution": {
+      "id": "tg-agents-md-constitution",
+      "name": "AGENTS.md Constitution",
+      "version": "0.1.0",
+      "description": "A standalone Spec Kit adapter that resolves repository AGENTS.md governance without copying or changing project rules.",
+      "author": "Timor Gruber",
+      "license": "MIT",
+      "tags": [
+        "governance",
+        "constitution",
+        "adapter",
+        "spec-kit"
+      ],
+      "download_url": "https://github.com/MrPointer/feature-dev-kit/releases/download/v0.1.0/tg-agents-md-constitution-0.1.0.zip",
+      "sha256": "48632d397aa9b7f8eab5bdfdf00daef32e6c060b7d4d321f2b0f943b6e14cc63"
+    },
+    "tg-feature-delivery": {
+      "id": "tg-feature-delivery",
+      "name": "Feature Delivery",
+      "version": "0.6.0",
+      "description": "Plan-backed feature definition, reviewed task packages, and isolated packet execution.",
+      "author": "Timor Gruber",
+      "license": "MIT",
+      "tags": [
+        "workflow",
+        "planning",
+        "spec-kit"
+      ],
+      "download_url": "https://github.com/MrPointer/feature-dev-kit/releases/download/v0.1.0/tg-feature-delivery-0.6.0.zip",
+      "sha256": "b0c61426620f50c0a4f860260ec03a9bbd0539b43c488cdd781e601e655d32d2"
+    }
+  }
+}

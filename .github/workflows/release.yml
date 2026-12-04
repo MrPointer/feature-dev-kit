@@ -1,0 +1,71 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  release:
+    name: Release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Resolve tag from bundle version
+        id: version
+        run: |
+          version="$(yq '.bundle.version' bundle/bundle.yml)"
+          if [ -z "$version" ] || [ "$version" = "null" ]; then
+            echo "bundle.version missing from bundle/bundle.yml" >&2
+            exit 1
+          fi
+          echo "tag=v${version}" >> "$GITHUB_OUTPUT"
+
+      - name: Create release if missing
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG exists; leaving it and its tag untouched."
+          else
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --generate-notes
+          fi
+
+      - name: Build and verify release assets
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: uv run scripts/release.py assets --tag "$TAG" --out dist
+
+      - name: Upload missing assets
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          existing="$(gh release view "$TAG" --json assets --jq '.assets[].name')"
+          missing=()
+          for file in dist/*; do
+            if grep -Fxq -- "$(basename "$file")" <<<"$existing"; then
+              echo "Already published: $(basename "$file")"
+            else
+              missing+=("$file")
+            fi
+          done
+          if [ "${#missing[@]}" -eq 0 ]; then
+            echo "No new assets to upload."
+            exit 0
+          fi
+          gh release upload "$TAG" "${missing[@]}"
