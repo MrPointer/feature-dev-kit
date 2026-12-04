@@ -20,7 +20,7 @@
     "tg-feature-delivery": {
       "id": "tg-feature-delivery",
       "name": "Feature Delivery",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "description": "Plan-backed feature definition, reviewed task packages, and isolated packet execution.",
       "author": "Timor Gruber",
       "license": "MIT",
@@ -29,8 +29,8 @@
         "planning",
         "spec-kit"
       ],
-      "download_url": "https://github.com/MrPointer/feature-dev-kit/releases/download/v0.1.0/tg-feature-delivery-0.6.0.zip",
-      "sha256": "b0c61426620f50c0a4f860260ec03a9bbd0539b43c488cdd781e601e655d32d2"
+      "download_url": "https://github.com/MrPointer/feature-dev-kit/releases/download/v0.1.2/tg-feature-delivery-0.6.1.zip",
+      "sha256": "df25ad8a1b8c5ee2d9857d76c681d5486eb161ec69648a565908eacd0ba5645c"
     }
   }
 }
