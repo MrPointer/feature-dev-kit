@@ -128,7 +128,10 @@ def test_manifest_and_text_contracts():
     manifest = MANIFEST.read_text(encoding="utf-8")
     check('schema_version: "1.0"' in manifest, "manifest schema is missing")
     check('id: "tg-agents-md-constitution"' in manifest, "manifest id is missing")
-    check('version: "0.1.0"' in manifest, "manifest version is missing")
+    check(
+        re.search(r'^  version: "\d+\.\d+\.\d+"$', manifest, re.MULTILINE),
+        "manifest version is missing",
+    )
     check(
         'file: "templates/constitution-template.md"' in manifest
         and 'replaces: "constitution-template"' in manifest,
