@@ -3,7 +3,7 @@ schema_version: "1.0"
 bundle:
   id: "tg-feature-dev-kit"
   name: "Feature Dev Kit"
-  version: "0.1.0"
+  version: "0.1.1"
   role: "feature-development"
   description: "Feature delivery workflow with AGENTS.md-based governance for Spec Kit projects."
   author: "Timor Gruber"
@@ -19,6 +19,6 @@ provides:
       priority: 10
       strategy: "replace"
     - id: "tg-agents-md-constitution"
-      version: "0.1.0"
+      version: "0.1.1"
       priority: 10
       strategy: "replace"
