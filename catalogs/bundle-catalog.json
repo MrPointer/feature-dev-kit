@@ -4,13 +4,13 @@
     "tg-feature-dev-kit": {
       "id": "tg-feature-dev-kit",
       "name": "Feature Dev Kit",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "description": "Feature delivery workflow with AGENTS.md-based governance for Spec Kit projects.",
       "author": "Timor Gruber",
       "license": "MIT",
       "role": "feature-development",
-      "download_url": "https://github.com/MrPointer/feature-dev-kit/releases/download/v0.1.1/tg-feature-dev-kit-0.1.1.zip",
-      "sha256": "2d81c9bc20578071e81852dbf3d3d8cf2c25ea17f2a74796e96f431aa677ea14"
+      "download_url": "https://github.com/MrPointer/feature-dev-kit/releases/download/v0.1.2/tg-feature-dev-kit-0.1.2.zip",
+      "sha256": "29a5c933f13ddb40704431da4ad2c3370e800aab1fb4d2504f3fb010b9e49dc6"
     }
   }
 }
