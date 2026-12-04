@@ -4,7 +4,7 @@
     "tg-agents-md-constitution": {
       "id": "tg-agents-md-constitution",
       "name": "AGENTS.md Constitution",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "A standalone Spec Kit adapter that resolves repository AGENTS.md governance without copying or changing project rules.",
       "author": "Timor Gruber",
       "license": "MIT",
@@ -14,8 +14,8 @@
         "adapter",
         "spec-kit"
       ],
-      "download_url": "https://github.com/MrPointer/feature-dev-kit/releases/download/v0.1.0/tg-agents-md-constitution-0.1.0.zip",
-      "sha256": "48632d397aa9b7f8eab5bdfdf00daef32e6c060b7d4d321f2b0f943b6e14cc63"
+      "download_url": "https://github.com/MrPointer/feature-dev-kit/releases/download/v0.1.1/tg-agents-md-constitution-0.1.1.zip",
+      "sha256": "4f1c50bf74a6ba0677c91b0680eedb6d36b98bac7264f32fcb600979ac7a5909"
     },
     "tg-feature-delivery": {
       "id": "tg-feature-delivery",
